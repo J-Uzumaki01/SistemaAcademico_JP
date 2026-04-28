@@ -1,2 +1,2 @@
 # SistemaAcademico_JP
-Sistema academico realizado en Oracle como SGBD en lenguaje JAVA
+Sistema academico desarrollado en SQLServer 2022 y Visual Studio c#
